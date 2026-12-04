@@ -43652,6 +43652,3121 @@
     "Hex": "#FFA500"
   },
   {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "LW",
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "LW",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Clear",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucent Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucent Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucent Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucentlight Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucentlight Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucentlight Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucentlight Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucentlight Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Basic",
+    "Color": "Translucent Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Bone White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Beige",
+    "Hex": "#F5F5DC"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Light Grey",
+    "Hex": "#D3D3D3"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Concrete Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Sky Blue",
+    "Hex": "#87CEEB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Dark Blue",
+    "Hex": "#00008B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Aqua",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "RGB Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Barbie Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Grape Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Peak Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Holly Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Olive Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Milky White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Bone White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Beige",
+    "Hex": "#F5F5DC"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Light Beige",
+    "Hex": "#F5F5DC"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Light Khaki",
+    "Hex": "#F0E68C"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Concrete Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "RGB Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Brick Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Magenta",
+    "Hex": "#FF00FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Olive Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Pine Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Peak Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "RGB Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Mint Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Matcha Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Grass Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Holly Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Jade Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Mustard Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "RGB Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Dark blue",
+    "Hex": "#00008B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Space Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Soft Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Very Peri",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Haze Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Aqua",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Light Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Peach Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Soft Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Almond Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Coral Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Apricot",
+    "Hex": "#FBCEB1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Lilac",
+    "Hex": "#C8A2C8"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Deep Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Milky White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Light Khaki",
+    "Hex": "#F0E68C"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Dark Grey",
+    "Hex": "#A9A9A9"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Lake Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Almond Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Mint Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Peach Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Lilac",
+    "Hex": "#C8A2C8"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Tangerine",
+    "Hex": "#F28500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Strawberry Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Matcha Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Morandi Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Morandi Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Rainbow",
+    "Hex": "#E40303, #FF8C00, #FFED00, #008026, #24408E, #732982"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Light Khaki",
+    "Hex": "#F0E68C"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Peach Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Almond Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Apricot",
+    "Hex": "#FBCEB1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Dark Grey",
+    "Hex": "#A9A9A9"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Lilac",
+    "Hex": "#C8A2C8"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Mint Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Matcha Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Concrete Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Alabaster White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Blue Brick",
+    "Hex": "#B44E4E"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Terracotta",
+    "Hex": "#E2725B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Earth Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Matte",
+    "Color": "Brick Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Warm White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "Concrete",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "6rolls Black+4rolls cold white+2rolls grey+1 roll silver+1 roll red+1 roll blue",
+    "Hex": "#000000, #FFFFFF, #808080, #C0C0C0, #FF0000, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Basic",
+    "Color": "7rolls Black+3rolls cold white+1 roll white+2rolls grey+2rolls silver",
+    "Hex": "#000000, #FFFFFF, #FFFFFF, #808080, #C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "6rolls Black+4rolls cold white+2rolls grey+1 roll silver+1 roll red+1 roll blue",
+    "Hex": "#000000, #FFFFFF, #808080, #C0C0C0, #FF0000, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus",
+    "Color": "7rolls Black+3rolls cold white+1 roll white+2rolls grey+2rolls silver",
+    "Hex": "#000000, #FFFFFF, #FFFFFF, #808080, #C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Deep Black+Milky White+Light Khaki+Almond Yellow",
+    "Hex": "#000000, #FFFFFF, #F0E68C, #FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Light Khaki+Almond Yellow+Lake Blue+Matcha Green",
+    "Hex": "#F0E68C, #FFFF00, #0000FF, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Deep Black*2+Milky White*2",
+    "Hex": "#000000, #FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Solid Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Translucent Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Translucent Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Translucent Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Translucent Magenta",
+    "Hex": "#FF00FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Gray",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Periwinkle Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Lite",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Peak Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Pine Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Olive Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Bone White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus HS",
+    "Color": "Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Plus HS",
+    "Color": "Solid Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Sliver",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus HS",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "Plus",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Cold White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Bone White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Beige",
+    "Hex": "#F5F5DC"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Milky White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Light Khaki",
+    "Hex": "#F0E68C"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Concrete Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Light Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Olive Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Pine Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Peak Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Holly Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Mustard Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Jade Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "RGB Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Matcha Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Mint Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Grass Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Dark Blue",
+    "Hex": "#00008B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Space Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Haze Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "RGB Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Soft Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Brick Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "RGB Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Magenta",
+    "Hex": "#FF00FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Soft Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Peach Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Coral Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Apricot",
+    "Hex": "#FBCEB1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Very Peri",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Lilac",
+    "Hex": "#C8A2C8"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Almond Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Plus Refilament",
+    "Color": "Aqua",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "HF",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "HF",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Metal",
+    "Color": "Silk Copper",
+    "Hex": "#B87333"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Metal",
+    "Color": "Silk Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Metal",
+    "Color": "Silk Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Dark Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Lime",
+    "Hex": "#00FF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Cyan",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Aqua",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Copper",
+    "Hex": "#B87333"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Rose Gold",
+    "Hex": "#B76E79"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk",
+    "Color": "Silk Bronze",
+    "Hex": "#CD7F32"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Red+Gold+Blue",
+    "Hex": "#FF0000, #FFD700, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Gold+Blue+Green",
+    "Hex": "#FFD700, #0000FF, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Silver+Black",
+    "Hex": "#C0C0C0, #000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Red+Gold",
+    "Hex": "#FF0000, #FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Silver+Blue",
+    "Hex": "#C0C0C0, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Candy",
+    "Color": "Blue+Green",
+    "Hex": "#0000FF, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Gold+Red+Green",
+    "Hex": "#FFD700, #FF0000, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Bule+Orange+Green",
+    "Hex": "#FFA500, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Gold+Green+Black",
+    "Hex": "#FFD700, #008000, #000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Brone+Purple+Green",
+    "Hex": "#800080, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Blue+Red+Purple",
+    "Hex": "#0000FF, #FF0000, #800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Gold+Silver+Copper",
+    "Hex": "#FFD700, #C0C0C0, #B87333"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Yellow+Blue",
+    "Hex": "#FF0000, #FFFF00, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Gold+Purple",
+    "Hex": "#FF0000, #FFD700, #800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Black+Gold",
+    "Hex": "#FF0000, #000000, #FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Green+Blue",
+    "Hex": "#FF0000, #008000, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Gold+Silver",
+    "Hex": "#FFD700, #C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+ Blue",
+    "Hex": "#FF0000, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Green+Blue",
+    "Hex": "#008000, #0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Black+Gold",
+    "Hex": "#000000, #FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Black+Red",
+    "Hex": "#000000, #FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Black+Green",
+    "Hex": "#000000, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Black+Purple",
+    "Hex": "#000000, #800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Gold",
+    "Hex": "#FF0000, #FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Purple+Gold",
+    "Hex": "#800080, #FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Red+Green",
+    "Hex": "#FF0000, #008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Magic",
+    "Color": "Blue+Silver",
+    "Hex": "#0000FF, #C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Metal",
+    "Color": "Bronze",
+    "Hex": "#CD7F32"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Metal",
+    "Color": "Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Magic",
+    "Color": "Dark Twinkling Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Magic",
+    "Color": "Dark Twinkling Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Magic",
+    "Color": "Dark Twinkling Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Magic",
+    "Color": "Dark Twinkling Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Chameleon",
+    "Color": "Galaxy Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Chameleon",
+    "Color": "Tech Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Chameleon",
+    "Color": "Nebula Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Chameleon",
+    "Color": "Polaris",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Chameleon",
+    "Color": "Raspberry Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Wood",
+    "Color": "Plain Wood",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Wood",
+    "Color": "Birch",
+    "Hex": "#DEB887"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Wood",
+    "Color": "Aspen",
+    "Hex": "#E8DCC4"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Wood",
+    "Color": "Walnut",
+    "Hex": "#773F1A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Wood",
+    "Color": "OAK",
+    "Hex": "#C19A6B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Rainbow",
+    "Color": "Morning Glory",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Rainbow",
+    "Color": "Forest",
+    "Hex": "#228B22"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Rainbow",
+    "Color": "Scorching Sun",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Rainbow",
+    "Color": "Universe",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Silk Rainbow",
+    "Color": "Coral",
+    "Hex": "#FF7F50"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Fire Engine Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Olive Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Dark Blue",
+    "Hex": "#00008B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Aqua",
+    "Hex": "#00FFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Concrete Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Red Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Green Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Green Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Purple Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Purple Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Green Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Red Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Black White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Fruit Candy",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Macaron",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Ocean",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Paddy Field",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Matte",
+    "Color": "Sunrise",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Luminous",
+    "Color": "Luminous Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Luminous",
+    "Color": "Luminous Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "UV Color Change",
+    "Color": "UV Change Fuchsia",
+    "Hex": "#FF00FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Blueschist",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Hornfels",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Limestone",
+    "Hex": "#DCD2C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Pegmatite",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Quartzite",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Tiger-Porphyry",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Granite",
+    "Hex": "#676767"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "Rock",
+    "Color": "Sandstone",
+    "Hex": "#C2985B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Luminous",
+    "Color": "Luminous Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Luminous",
+    "Color": "Luminous Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent light orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent light purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent light blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent light green",
+    "Hex": "#90EE90"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent light pink",
+    "Hex": "#FFB6C1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "translucent green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "Clear",
+    "Color": "clear",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "ST",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "ST",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "ST",
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "CF",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "CF",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "CF",
+    "Color": "Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "CF",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PLA",
+    "Variant": "CF",
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PA",
+    "Variant": null,
+    "Color": "Clear",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PA",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "CF",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "CF",
+    "Color": "Dark Red",
+    "Hex": "#8B0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "CF",
+    "Color": "Dark Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "CF",
+    "Color": "Dark Blue",
+    "Hex": "#00008B"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ABS",
+    "Variant": "CF",
+    "Color": "Dark Green",
+    "Hex": "#006400"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "CF",
+    "Color": "Dark Grey",
+    "Hex": "#A9A9A9"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "CF",
+    "Color": "Antique Brass",
+    "Hex": "#B5A642"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "CF",
+    "Color": "Black Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "CF",
+    "Color": "Blackish Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PETG",
+    "Variant": "CF",
+    "Color": "Deep Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "LW",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "LW",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Rainbow",
+    "Hex": "#E40303, #FF8C00, #FFED00, #008026, #24408E, #732982"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Purple",
+    "Hex": "#800080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "95A",
+    "Color": "Transparent Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "LW",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "LW",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "TPU",
+    "Variant": "LW",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "90A",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "90A",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "90A",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "85A",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "85A",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "85A",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "LW",
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PEBA",
+    "Variant": "LW",
+    "Color": "Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "ASA+P175B1KG-US",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "ASA+P175C-W1KG-US",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "ASA+P175H1KG-US",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "ASA+P175R1KG-US",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "ASA",
+    "Variant": "Plus",
+    "Color": "ASA+P175W-W1KG-US",
+    "Hex": null
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Solid Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Transparent Grey",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Transparent Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F5F0E1"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Solid White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Solid Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Solid Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "eSUN",
+    "Material": "PET",
+    "Variant": null,
+    "Color": "Transparent Orange",
+    "Hex": "#FFA500"
+  },
+  {
     "Brand": "Bambu Lab",
     "Material": "<span",
     "Variant": "class=\"align-middle\">PLA Basic</span>",
@@ -43690,6 +46805,13 @@
     "Brand": "Bambu Lab",
     "Material": "<span",
     "Variant": "class=\"align-middle\">PLA Basic</span>",
+    "Color": "Gold",
+    "Hex": "#FFD700"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Basic</span>",
     "Color": "Pumpkin Orange",
     "Hex": "#FFA500"
   },
@@ -43699,13 +46821,6 @@
     "Variant": "class=\"align-middle\">PLA Basic</span>",
     "Color": "Orange",
     "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Basic</span>",
-    "Color": "Gold",
-    "Hex": "#FFD700"
   },
   {
     "Brand": "Bambu Lab",
@@ -43865,15 +46980,15 @@
     "Brand": "Bambu Lab",
     "Material": "<span",
     "Variant": "class=\"align-middle\">PETG Basic</span>",
-    "Color": "Hot Pink",
-    "Hex": "#FF69B4"
+    "Color": "Purple",
+    "Hex": "#800080"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
     "Variant": "class=\"align-middle\">PETG Basic</span>",
-    "Color": "Purple",
-    "Hex": "#800080"
+    "Color": "Hot Pink",
+    "Hex": "#FF69B4"
   },
   {
     "Brand": "Bambu Lab",
@@ -43892,79 +47007,240 @@
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Basic 10 Pack</span>",
-    "Color": "Black",
-    "Hex": "#000000"
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Gold",
+    "Hex": "#FFD700"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Pure</span>",
-    "Color": "Milky Pink",
-    "Hex": "#FFC0CB"
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Titan Gray",
+    "Hex": "#808080"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Pure</span>",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Candy Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Candy Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Mint",
+    "Hex": "#98FF98"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
     "Color": "Baby Blue",
     "Hex": "#89CFF0"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Pure</span>",
-    "Color": "Apricot",
-    "Hex": "#FBCEB1"
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Purple",
+    "Hex": "#800080"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Pure</span>",
-    "Color": "Pure White",
-    "Hex": "#FFFFFF"
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Rose Gold",
+    "Hex": "#B76E79"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Pure</span>",
-    "Color": "Absolute Black",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Color": "Champagne",
+    "Hex": "#F7E7CE"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Black",
     "Hex": "#000000"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
-    "Color": "Cyan",
-    "Hex": "#00FFFF"
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Silver",
+    "Hex": "#C0C0C0"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
-    "Color": "Magenta",
-    "Hex": "#FF00FF"
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
-    "Color": "Yellow",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Bambu Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Olive",
+    "Hex": "#808000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Azure",
+    "Hex": "#F0FFFF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Navy Blue",
+    "Hex": "#0000FF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Tangerine Yellow",
     "Hex": "#FFFF00"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
-    "Color": "Key",
-    "Hex": null
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Orange",
+    "Hex": "#FFA500"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
-    "Color": "White",
+    "Variant": "class=\"align-middle\">ABS</span>",
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PLA Matte 10-20 Pack</span>",
+    "Color": "Charcoal",
+    "Hex": "#36454F"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Light Blue",
+    "Hex": "#ADD8E6"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Teal",
+    "Hex": "#008080"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Clear",
     "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Gray",
+    "Hex": "#808080"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Olive",
+    "Hex": "#808000"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Brown",
+    "Hex": "#A52A2A"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Orange",
+    "Hex": "#FFA500"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Pink",
+    "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "class=\"align-middle\">PETG Translucent</span>",
+    "Color": "Purple",
+    "Hex": "#800080"
   },
   {
     "Brand": "Bambu Lab",
@@ -44144,2493 +47420,78 @@
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Gold",
-    "Hex": "#FFD700"
+    "Variant": "class=\"align-middle\">PLA Pure</span>",
+    "Color": "Milky Pink",
+    "Hex": "#FFC0CB"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Titan Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Candy Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Candy Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Mint",
-    "Hex": "#98FF98"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
+    "Variant": "class=\"align-middle\">PLA Pure</span>",
     "Color": "Baby Blue",
     "Hex": "#89CFF0"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Purple",
-    "Hex": "#800080"
+    "Variant": "class=\"align-middle\">PLA Pure</span>",
+    "Color": "Apricot",
+    "Hex": "#FBCEB1"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Rose Gold",
-    "Hex": "#B76E79"
+    "Variant": "class=\"align-middle\">PLA Pure</span>",
+    "Color": "Pure White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
+    "Variant": "class=\"align-middle\">PLA Pure</span>",
+    "Color": "Absolute Black",
+    "Hex": "#000000"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Silk+</span>",
-    "Color": "Champagne",
-    "Hex": "#F7E7CE"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
+    "Variant": "class=\"align-middle\">PLA Basic 10-20 Pack</span>",
     "Color": "Black",
     "Hex": "#000000"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "White",
-    "Hex": "#FFFFFF"
+    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Color": "Cyan",
+    "Hex": "#00FFFF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Bambu Green",
-    "Hex": "#008000"
+    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Color": "Magenta",
+    "Hex": "#FF00FF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Olive",
-    "Hex": "#808000"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Tangerine Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Azure",
-    "Hex": "#F0FFFF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">ABS</span>",
-    "Color": "Navy Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PLA Matte 10 Pack</span>",
-    "Color": "Charcoal",
-    "Hex": "#36454F"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Teal",
-    "Hex": "#008080"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Clear",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Olive",
-    "Hex": "#808000"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Bambu Lab",
-    "Material": "<span",
-    "Variant": "class=\"align-middle\">PETG Translucent</span>",
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "White Max Silk",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Red Max Silk",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Pink Max Silk",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Gray Max Silk",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Bronze Max Silk",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Blue Max Silk",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Black Max Silk",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Gold Max Silk",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
+    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
     "Color": "Yellow",
     "Hex": "#FFFF00"
   },
   {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Iron Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Cool Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Teal",
-    "Hex": "#008080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Sage Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Sea Breeze",
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Color": "Key",
     "Hex": null
   },
   {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Slate Blue",
-    "Hex": "#6A5ACD"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Robin Egg Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Peach",
-    "Hex": null
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Pecan Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Olive Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Neon Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Mustard",
-    "Hex": "#FFDB58"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Laker Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Flesh",
-    "Hex": "#FFDBAC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Dark Red",
-    "Hex": "#8B0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Dark Raspberry",
-    "Hex": null
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Dark Blue",
-    "Hex": "#00008B"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Coral",
-    "Hex": "#FF7F50"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
+    "Brand": "Bambu Lab",
+    "Material": "<span",
+    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
     "Color": "White",
     "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Hot Pink",
-    "Hex": "#FF69B4"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Max V2",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Peacock Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Lime Green",
-    "Hex": "#32CD32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Lake Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Gray Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Electric Lime",
-    "Hex": "#00FF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Dark Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Dark Green",
-    "Hex": "#006400"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Rapid",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Rose Gold",
-    "Hex": "#B76E79"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Apple Sauce",
-    "Hex": null
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Jelly Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Eggplant Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Caribbean Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Brick Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Blush Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Topaz Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Canteloupe Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Dusty Plum",
-    "Hex": "#DDA0DD"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Salmon Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Peopod Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Guacamole Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Butter Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Vivid Tangerine",
-    "Hex": "#F28500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Ivory",
-    "Hex": "#FFFFF0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Cedar Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Peacock Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Light Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Light Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Lime Green",
-    "Hex": "#32CD32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Iron Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Gray Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Forest Green",
-    "Hex": "#228B22"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Dark Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Chocolate",
-    "Hex": "#D2691E"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Cool Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Baby Blue",
-    "Hex": "#89CFF0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Neon Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Beige",
-    "Hex": "#F5F5DC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Pastel Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Soft Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Seafoam Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Light Periwinkle",
-    "Hex": "#CCCCFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Light Lavender",
-    "Hex": "#E6E6FA"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Lemon Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Lemonade",
-    "Hex": null
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Cool Mint",
-    "Hex": "#98FF98"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Cherry Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Baby Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Light Rainbow",
-    "Hex": "#E40303, #FF8C00, #FFED00, #008026, #24408E, #732982"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Dark Rainbow",
-    "Hex": "#E40303, #FF8C00, #FFED00, #008026, #24408E, #732982"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Pastel Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Peacock Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Neon Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Mint",
-    "Hex": "#98FF98"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Light Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Light Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Lime Green",
-    "Hex": "#32CD32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Iron Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Gray Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Forest Green",
-    "Hex": "#228B22"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Dark Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Cool Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Beige",
-    "Hex": "#F5F5DC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Pro+",
-    "Color": "Baby Blue",
-    "Hex": "#89CFF0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Dark Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Forest Green",
-    "Hex": "#228B22"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Lime Green",
-    "Hex": "#32CD32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Gray Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Light Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Baby Blue",
-    "Hex": "#89CFF0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Light Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Peacock Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Rust",
-    "Hex": "#B7410E"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Neon Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Metallic Finish",
-    "Color": "Beige",
-    "Hex": "#F5F5DC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Peacock Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Pastel Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Pastel Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Pastel Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte Stone",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Terracotta",
-    "Hex": "#E2725B"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Olive",
-    "Hex": "#808000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Navy",
-    "Hex": "#000080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Kraft",
-    "Hex": "#C09A6B"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Matte",
-    "Color": "Ash Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Dark Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Wood",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Midnight Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Light Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Lime Green",
-    "Hex": "#32CD32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Light Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Light Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Electric Lime",
-    "Hex": "#00FF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Dark Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Chocolate",
-    "Hex": "#D2691E"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Baby Blue",
-    "Hex": "#89CFF0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Lake Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Gray Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Dark Green",
-    "Hex": "#006400"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Paint Free",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Brick Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Granite Rock",
-    "Hex": "#676767"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Granite",
-    "Hex": "#676767"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Stone",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Sparkle",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": "Transparent",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Glow In The Dark",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Glow In The Dark",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Glow In The Dark",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Mint",
-    "Hex": "#98FF98"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Silk",
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Temperature Color Changing",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "TPU",
-    "Variant": null,
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "UV Color Changing",
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "UV Color Changing",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Transparent",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Carbon Fiber",
-    "Color": "Natural",
-    "Hex": "#F5F0E1"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Neon Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": null,
-    "Color": "Beige",
-    "Hex": "#F5F5DC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PETG",
-    "Variant": null,
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PC",
-    "Variant": "Transparent",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PC",
-    "Variant": "Transparent",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "Nylon",
-    "Variant": null,
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "Nylon",
-    "Variant": null,
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "PLA",
-    "Variant": "Performance",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Silver",
-    "Hex": "#C0C0C0"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Purple",
-    "Hex": "#800080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Pink",
-    "Hex": "#FFC0CB"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Gold",
-    "Hex": "#FFD700"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Yellow",
-    "Hex": "#FFFF00"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "White",
-    "Hex": "#FFFFFF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Red",
-    "Hex": "#FF0000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Orange",
-    "Hex": "#FFA500"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Blue",
-    "Hex": "#0000FF"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": "Transparent",
-    "Color": "Black",
-    "Hex": "#000000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Copper",
-    "Hex": "#B87333"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Gray",
-    "Hex": "#808080"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Bronze",
-    "Hex": "#CD7F32"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Neon Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Brown",
-    "Hex": "#A52A2A"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Beige",
-    "Hex": "#F5F5DC"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Mint Green",
-    "Hex": "#008000"
-  },
-  {
-    "Brand": "Hatchbox",
-    "Material": "ABS",
-    "Variant": null,
-    "Color": "Light Blue",
-    "Hex": "#ADD8E6"
   }
 ]
