@@ -3269,6 +3269,13 @@
     "Hex": "#FFFFFF"
   },
   {
+    "Brand": "Alchemakes",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "HT Dark grey",
+    "Hex": "#48474C"
+  },
+  {
     "Brand": "AmazonBasics",
     "Material": "ABS",
     "Variant": null,
@@ -17603,6 +17610,13 @@
     "Variant": null,
     "Color": "Metal Aurora Green",
     "Hex": "#3A8D88"
+  },
+  {
+    "Brand": "Machi",
+    "Material": "ABS",
+    "Variant": null,
+    "Color": "Grey",
+    "Hex": "#8E9DA2"
   },
   {
     "Brand": "MarsWork",
@@ -32791,7 +32805,7 @@
     "Brand": "Snapmaker",
     "Material": "ASA",
     "Variant": null,
-    "Color": "(RFID) Black",
+    "Color": "(RFID) Carbon Black",
     "Hex": "#161618"
   },
   {
@@ -32831,10 +32845,66 @@
   },
   {
     "Brand": "Snapmaker",
+    "Material": "PEBA-90A",
+    "Variant": null,
+    "Color": "Bright Yellow",
+    "Hex": "#FFED00"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PEBA-90A",
+    "Variant": null,
+    "Color": "Cool Grey",
+    "Hex": "#7E888D"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PEBA-90A",
+    "Variant": null,
+    "Color": "Jet Black",
+    "Hex": "#1F2329"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PEBA-90A",
+    "Variant": null,
+    "Color": "Pure White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PEBA-90A",
+    "Variant": null,
+    "Color": "Vibrant Orange",
+    "Hex": "#FF7B00"
+  },
+  {
+    "Brand": "Snapmaker",
     "Material": "PETG",
     "Variant": null,
     "Color": "Blue",
     "Hex": "#0066FF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Apple Green",
+    "Hex": "#9DF48F"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Aquamarine",
+    "Hex": "#53EECA"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Avocado Green",
+    "Hex": "#436E42"
   },
   {
     "Brand": "Snapmaker",
@@ -32861,6 +32931,20 @@
     "Brand": "Snapmaker",
     "Material": "PETG",
     "Variant": null,
+    "Color": "HF Cornflower Blue",
+    "Hex": "#4895F9"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Dark Green",
+    "Hex": "#223622"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "HF Deep Purple",
     "Hex": "#473378"
   },
@@ -32868,8 +32952,57 @@
     "Brand": "Snapmaker",
     "Material": "PETG",
     "Variant": null,
+    "Color": "HF Green",
+    "Hex": "#38B837"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Ice Blue",
+    "Hex": "#B1E4E3"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Ink Blue",
+    "Hex": "#1A4E8A"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Iris Purple",
+    "Hex": "#685BC7"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "HF Light Gray",
     "Hex": "#ACB8C5"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Light Pink",
+    "Hex": "#F5BEE9"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Maroon",
+    "Hex": "#7E2D40"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Ocean Blue",
+    "Hex": "#4EC3E0"
   },
   {
     "Brand": "Snapmaker",
@@ -32884,6 +33017,13 @@
     "Variant": null,
     "Color": "HF Red",
     "Hex": "#FF1523"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Saga Green",
+    "Hex": "#A3B2A4"
   },
   {
     "Brand": "Snapmaker",
@@ -32905,6 +33045,13 @@
     "Variant": null,
     "Color": "HF White",
     "Hex": "#F4F9FF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HF Yellow",
+    "Hex": "#FBE95C"
   },
   {
     "Brand": "Snapmaker",
@@ -32971,6 +33118,62 @@
   },
   {
     "Brand": "Snapmaker",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Translucent White",
+    "Hex": "#EBEBEB"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#0D0D0D"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Burnt Orange",
+    "Hex": "#C7653E"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Dark Gray",
+    "Hex": "#606068"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Dark Red",
+    "Hex": "#853E3E"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Deep Blue",
+    "Hex": "#2F4E93"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Purple",
+    "Hex": "#706399"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PETG-CF",
+    "Variant": null,
+    "Color": "Teal",
+    "Hex": "#237D7C"
+  },
+  {
+    "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
     "Color": "Black",
@@ -32987,8 +33190,36 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Glow-in-the-dark Blue",
+    "Hex": "#7AC0E9"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Glow-in-the-dark Green",
-    "Hex": "#3CB371"
+    "Hex": "#A1FFAC"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Glow-in-the-dark Orange",
+    "Hex": "#FF9D5B"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Glow-in-the-dark Pink",
+    "Hex": "#F17B8F"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Glow-in-the-dark Yellow",
+    "Hex": "#F8FF80"
   },
   {
     "Brand": "Snapmaker",
@@ -33155,6 +33386,34 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Pastel Rainbow",
+    "Hex": "#71D9F2, #77CEF0, #9AC5FB, #B5ACFF, #E29CE6, #FF9ED1, #FFC89B, #FBF4A3, #C6F5B5, #A1E7E3"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Aqua Blue",
+    "Hex": "#4CC1CB"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Bright Orange",
+    "Hex": "#EB6232"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Champagne",
+    "Hex": "#F3CFB2"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Silk Copper",
     "Hex": "#AF6B4C"
   },
@@ -33211,6 +33470,13 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Silk Emerald Green",
+    "Hex": "#55B687"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Silk Garnet Red",
     "Hex": "#C1443F"
   },
@@ -33225,8 +33491,36 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Silk Ink Black",
+    "Hex": "#363538"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Neon Green",
+    "Hex": "#A8FF54"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Olive Green",
+    "Hex": "#7F865B"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Silk Pearl Pink",
     "Hex": "#EFC2CA"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Silk Pearl White",
+    "Hex": "#DFE4E4"
   },
   {
     "Brand": "Snapmaker",
@@ -33241,6 +33535,20 @@
     "Variant": null,
     "Color": "Silk Silver",
     "Hex": "#BCC2C8"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Army Green",
+    "Hex": "#31532E"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Azure Blue",
+    "Hex": "#0066D9"
   },
   {
     "Brand": "Snapmaker",
@@ -33281,6 +33589,27 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "SnapSpeed Burgundy Red",
+    "Hex": "#911821"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Caramel Brown",
+    "Hex": "#CB8748"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Charcoal Gray",
+    "Hex": "#485259"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "SnapSpeed Cocoa Brown",
     "Hex": "#674B47"
   },
@@ -33316,8 +33645,22 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "SnapSpeed Light Purple",
+    "Hex": "#D3D0EB"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "SnapSpeed Magenta",
     "Hex": "#F24574"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Mint Green",
+    "Hex": "#AFD6C1"
   },
   {
     "Brand": "Snapmaker",
@@ -33337,6 +33680,13 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "SnapSpeed Peach Beige",
+    "Hex": "#EEDDD2"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "SnapSpeed Pearl White",
     "Hex": "#E2DEDB"
   },
@@ -33346,6 +33696,13 @@
     "Variant": null,
     "Color": "SnapSpeed Pink",
     "Hex": "#FFC0CB"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "SnapSpeed Plum Purple",
+    "Hex": "#660066"
   },
   {
     "Brand": "Snapmaker",
@@ -33372,6 +33729,13 @@
     "Brand": "Snapmaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "SnapSpeed Turquoise Blue",
+    "Hex": "#53D6D0"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "SnapSpeed Warm Beige",
     "Hex": "#C19E86"
   },
@@ -33381,6 +33745,83 @@
     "Variant": null,
     "Color": "SnapSpeed Yellow",
     "Hex": "#F4C032"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Support Natural White",
+    "Hex": "#EBF7FF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Amber",
+    "Hex": "#C08559"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Blue",
+    "Hex": "#46BAE0"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Cyan",
+    "Hex": "#7FEBE2"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Dark Red",
+    "Hex": "#990002"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Green",
+    "Hex": "#008729"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Light Gray",
+    "Hex": "#B1ACA6"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Light Purple",
+    "Hex": "#A7A8D9"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Magenta",
+    "Hex": "#DC0080"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Pink",
+    "Hex": "#EEBCC8"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Yellow",
+    "Hex": "#FFF200"
   },
   {
     "Brand": "Snapmaker",
@@ -33444,6 +33885,55 @@
     "Variant": null,
     "Color": "Wood Walnut",
     "Hex": "#775C50"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Chestnut Brown",
+    "Hex": "#9B7C56"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Denim Blue",
+    "Hex": "#49799D"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Graphite Gray",
+    "Hex": "#54555B"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Matcha Green",
+    "Hex": "#6F8653"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Violet Purple",
+    "Hex": "#725E7C"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "Wine Red",
+    "Hex": "#823F2E"
   },
   {
     "Brand": "Snapmaker",
@@ -33554,8 +34044,8 @@
     "Brand": "Snapmaker",
     "Material": "TPU-95A",
     "Variant": null,
-    "Color": "Yellow",
-    "Hex": "#F5CE00"
+    "Color": "White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "Soleyin",
@@ -43934,35 +44424,35 @@
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Variant": "class=\"align-middle\">PLA Palette</span>",
     "Color": "Cyan",
     "Hex": "#00FFFF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Variant": "class=\"align-middle\">PLA Palette</span>",
     "Color": "Magenta",
     "Hex": "#FF00FF"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Variant": "class=\"align-middle\">PLA Palette</span>",
     "Color": "Yellow",
     "Hex": "#FFFF00"
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Variant": "class=\"align-middle\">PLA Palette</span>",
     "Color": "Key",
     "Hex": null
   },
   {
     "Brand": "Bambu Lab",
     "Material": "<span",
-    "Variant": "data-testid=\"pdp-title-new-tag\" class=\"inline-flex shrink-0 items-center justify-center font-bold h-[20px] w-[38px] rounded-[4px] text-[12px] leading-[17px] text-white bg-[linear-gradient(180deg,#00D651_0%,#00AE42_138.33%)] xl:h-[24px] xl:w-auto xl:bg-[#e1f8eb] xl:bg-none xl:px-[10px] xl:text-[#00ae42] mr-content-3 align-middle\">New</span><span class=\"align-middle\">PLA Palette</span>",
+    "Variant": "class=\"align-middle\">PLA Palette</span>",
     "Color": "White",
     "Hex": "#FFFFFF"
   },
