@@ -1746,13 +1746,6 @@
     "Brand": "3DJAKE",
     "Material": "PLA",
     "Variant": null,
-    "Color": "Light Blue",
-    "Hex": "#2271B3"
-  },
-  {
-    "Brand": "3DJAKE",
-    "Material": "PLA",
-    "Variant": null,
     "Color": "Light Gray",
     "Hex": "#D7D7D7"
   },
@@ -1895,6 +1888,13 @@
     "Variant": null,
     "Color": "Silver",
     "Hex": "#A5A5A5"
+  },
+  {
+    "Brand": "3DJAKE",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sky Blue",
+    "Hex": "#2271B3"
   },
   {
     "Brand": "3DJAKE",
@@ -5107,7 +5107,259 @@
     "Material": "PETG",
     "Variant": null,
     "Color": "Hyper Speed Army Green",
-    "Hex": "#013C02"
+    "Hex": "#55593E"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Black",
+    "Hex": "#323336"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Blue",
+    "Hex": "#509DD9"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Fuchsia Pink",
+    "Hex": "#ED3F98"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Grass Green",
+    "Hex": "#1CB121"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Grey",
+    "Hex": "#878F9A"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Light Green",
+    "Hex": "#81E642"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Light Grey",
+    "Hex": "#CDCDCD"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Lila",
+    "Hex": "#665ED0"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Lipstick Red",
+    "Hex": "#E80C22"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Medium Grey",
+    "Hex": "#C1C2B8"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Metallic Red",
+    "Hex": "#BD0F2C"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Moon Light",
+    "Hex": "#D6D6D6"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Neon Lime",
+    "Hex": "#C8F200"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Neon Yellow",
+    "Hex": "#FFED29"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Orange",
+    "Hex": "#F16108"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Baby Blue",
+    "Hex": "#8DDFED"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Banana Yellow",
+    "Hex": "#DDD692"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Ice Cream Pink",
+    "Hex": "#DBA6A6"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Lavender",
+    "Hex": "#BA9BC6"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Mint Green",
+    "Hex": "#D1F8EE"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pastel Peach",
+    "Hex": "#CF877B"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Pine Green",
+    "Hex": "#234E18"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Powder Blue",
+    "Hex": "#A9CECD"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Purple",
+    "Hex": "#7E40B5"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Raspberry Red",
+    "Hex": "#F5184C"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Royal Blue",
+    "Hex": "#1541D1"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Silver",
+    "Hex": "#8B8787"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Skin Cappuccino",
+    "Hex": "#924F3D"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Skin Espresso",
+    "Hex": "#432820"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Skin Latte",
+    "Hex": "#E5B28A"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Skin Macchiato",
+    "Hex": "#70512E"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Soft Beige",
+    "Hex": "#9E836F"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Tiger Orange",
+    "Hex": "#EA010F"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Turquoise Blue",
+    "Hex": "#3ECCB9"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed White",
+    "Hex": "#FDFFF7"
+  },
+  {
+    "Brand": "AzureFilm",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Hyper Speed Yellow",
+    "Hex": "#F6E229"
   },
   {
     "Brand": "AzureFilm",
@@ -9852,6 +10104,69 @@
     "Brand": "Elegoo",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Translucent Crystal White",
+    "Hex": "#FDFCF1"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Green",
+    "Hex": "#008755"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Light Blue",
+    "Hex": "#5BC2E7"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Light Grey",
+    "Hex": "#898D8D"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Light Purple",
+    "Hex": "#8B84D7"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Pink",
+    "Hex": "#F67599"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Red",
+    "Hex": "#C5003E"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Rose Red",
+    "Hex": "#DA1984"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Translucent Yellow",
+    "Hex": "#FFD100"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "White",
     "Hex": "#FFFFFF"
   },
@@ -10043,6 +10358,55 @@
     "Variant": null,
     "Color": "Yellow",
     "Hex": "#FEF406"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Blue",
+    "Hex": "#2240AF"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Green",
+    "Hex": "#00968F"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Grey",
+    "Hex": "#5B6770"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#EA140E"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "Translucent",
+    "Hex": "#FDFCF180"
+  },
+  {
+    "Brand": "Elegoo",
+    "Material": "TPU-95A",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "Eryone",
@@ -15344,6 +15708,13 @@
     "Hex": "#FFFFFF"
   },
   {
+    "Brand": "Hotfine",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Basic Purple",
+    "Hex": "#684387"
+  },
+  {
     "Brand": "Inland",
     "Material": "PLA",
     "Variant": null,
@@ -16810,6 +17181,13 @@
     "Brand": "JAYO",
     "Material": "PLA+",
     "Variant": null,
+    "Color": "Beige",
+    "Hex": "#F0E0D6"
+  },
+  {
+    "Brand": "JAYO",
+    "Material": "PLA+",
+    "Variant": null,
     "Color": "Black",
     "Hex": "#000000"
   },
@@ -16826,6 +17204,27 @@
     "Variant": null,
     "Color": "Blue Silk",
     "Hex": "#49CCFF"
+  },
+  {
+    "Brand": "JAYO",
+    "Material": "PLA+",
+    "Variant": null,
+    "Color": "Chocolate",
+    "Hex": "#5A3628"
+  },
+  {
+    "Brand": "JAYO",
+    "Material": "PLA+",
+    "Variant": null,
+    "Color": "Coffee",
+    "Hex": "#362111"
+  },
+  {
+    "Brand": "JAYO",
+    "Material": "PLA+",
+    "Variant": null,
+    "Color": "Gold",
+    "Hex": "#EFA537"
   },
   {
     "Brand": "JAYO",
@@ -16875,6 +17274,13 @@
     "Variant": null,
     "Color": "Red",
     "Hex": "#F24045"
+  },
+  {
+    "Brand": "JAYO",
+    "Material": "PLA+",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "JAYO",
@@ -18329,6 +18735,27 @@
     "Brand": "NOVTAU",
     "Material": "ABS",
     "Variant": null,
+    "Color": "ESD Black",
+    "Hex": "#343434"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "ABS",
+    "Variant": null,
+    "Color": "FR Black",
+    "Hex": "#414241"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "ABS",
+    "Variant": null,
+    "Color": "FR White",
+    "Hex": "#F6F3EC"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "ABS",
+    "Variant": null,
     "Color": "Gold",
     "Hex": "#CA872E"
   },
@@ -18401,6 +18828,13 @@
     "Variant": null,
     "Color": "Wood Tone",
     "Hex": "#AE9170"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "ABS-CF",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#393939"
   },
   {
     "Brand": "NOVTAU",
@@ -18488,6 +18922,181 @@
   },
   {
     "Brand": "NOVTAU",
+    "Material": "ASA-GF",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#444444"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#393939"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Bronze",
+    "Hex": "#968C67"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Brown",
+    "Hex": "#6E4642"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Deep Blue",
+    "Hex": "#3455B3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Gold",
+    "Hex": "#DAA04B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F0E7D4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Pale Blue",
+    "Hex": "#80DACE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#B23439"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Skin Tone",
+    "Hex": "#EBC69E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Sky Blue",
+    "Hex": "#34BDE3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Transparent",
+    "Hex": "#F6F5F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "HIPS",
+    "Variant": null,
+    "Color": "Wood Tone",
+    "Hex": "#C3A582"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#303030"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Bronze",
+    "Hex": "#968C67"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Brown",
+    "Hex": "#6E4642"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Deep Blue",
+    "Hex": "#3455B3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Gold",
+    "Hex": "#DAA04B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F0E7D4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Natural Clear",
+    "Hex": "#F6F5F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Pale Blue",
+    "Hex": "#80DACE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#B13439"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Skin Tone",
+    "Hex": "#EBC69E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Sky Blue",
+    "Hex": "#34BDE3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PA6",
+    "Variant": null,
+    "Color": "Wood Tone",
+    "Hex": "#C3A582"
+  },
+  {
+    "Brand": "NOVTAU",
     "Material": "PA6-CF",
     "Variant": null,
     "Color": "Black",
@@ -18513,6 +19122,62 @@
     "Variant": null,
     "Color": "White",
     "Hex": "#CFCDCC"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PC+ABS",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F7ECD7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#323232"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Blue",
+    "Hex": "#3AB5F6"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Orange",
+    "Hex": "#F99D41"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Rainbow Blue-Purple",
+    "Hex": "#C0B1F2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#F25663"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "Summer Rainbow",
+    "Hex": "#F7D754"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PEBA",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#EFEEEA"
   },
   {
     "Brand": "NOVTAU",
@@ -18987,8 +19652,288 @@
     "Brand": "NOVTAU",
     "Material": "PETG",
     "Variant": null,
+    "Color": "Chameleon Black Chameleon",
+    "Hex": "#5A767C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Blue",
+    "Hex": "#43758C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Gold",
+    "Hex": "#8D937B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Green",
+    "Hex": "#557B69"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Purple",
+    "Hex": "#5E5871"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Four-Leaf Clover",
+    "Hex": "#9EE39A"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Klein Blue",
+    "Hex": "#74C2DD"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Polaris",
+    "Hex": "#52CAB8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Red Rose",
+    "Hex": "#F69CA9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Chameleon Violet",
+    "Hex": "#C5D4EF"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Firefly Blue",
+    "Hex": "#F1EFED"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Firefly Green",
+    "Hex": "#E6E6E6"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Blue",
+    "Hex": "#33B5EA"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Natural",
+    "Hex": "#ECE7D2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Orange",
+    "Hex": "#F9AD5A"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Purple",
+    "Hex": "#BB84D3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Rainbow Earth",
+    "Hex": "#B8A87B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow Glow Rainbow Spectrum",
+    "Hex": "#B5F4B5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow White Glow Blue",
+    "Hex": "#E7E7E7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow White Glow Rainbow",
+    "Hex": "#E6E3D2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Glow White Glow Red",
+    "Hex": "#EEEDE7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HT Black",
+    "Hex": "#2D2D2D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HT Clear",
+    "Hex": "#DDDDDE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "HT White",
+    "Hex": "#F0F0EF"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "Marble Light Gray",
     "Hex": "#B0B0B2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Apricot",
+    "Hex": "#ECCF98"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Avocado Green",
+    "Hex": "#A2D384"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Black",
+    "Hex": "#343434"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Glacier Blue",
+    "Hex": "#77CECC"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Gray",
+    "Hex": "#7C7C7C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Khaki",
+    "Hex": "#CFA684"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Light Blue",
+    "Hex": "#9CC1D8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Light Coffee",
+    "Hex": "#C28656"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Light Wood",
+    "Hex": "#E0BF8C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Lime Green",
+    "Hex": "#AFDC19"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Pale Yellow",
+    "Hex": "#EAD492"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Pink",
+    "Hex": "#F3B6BF"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Red",
+    "Hex": "#E1372F"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Skin Tone",
+    "Hex": "#E9D4BD"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte Violet",
+    "Hex": "#ADA0CE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Matte Matte White",
+    "Hex": "#EAEAEA"
   },
   {
     "Brand": "NOVTAU",
@@ -19722,6 +20667,76 @@
     "Brand": "NOVTAU",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Chameleon Black Chameleon",
+    "Hex": "#5B767C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Blue",
+    "Hex": "#42758C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Gold",
+    "Hex": "#8D937B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Green",
+    "Hex": "#567B69"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Fantasy Purple",
+    "Hex": "#5E5871"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Four-Leaf Clover",
+    "Hex": "#9EE39A"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Klein Blue",
+    "Hex": "#74C2DE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Polaris",
+    "Hex": "#52CAB8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Red Rose",
+    "Hex": "#F79CA8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Chameleon Violet",
+    "Hex": "#C6D5F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Glow Blue",
     "Hex": "#71C5E7"
   },
@@ -19864,6 +20879,160 @@
     "Variant": null,
     "Color": "Glow Yellow",
     "Hex": "#E3F160"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Black",
+    "Hex": "#3B3B3B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Blue",
+    "Hex": "#1E9FEB"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Gray",
+    "Hex": "#959595"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Ivory White",
+    "Hex": "#F1EDE6"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Pink",
+    "Hex": "#F71AA3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "High-Speed Yellow",
+    "Hex": "#FAEB31"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Apricot Blossom",
+    "Hex": "#F4BCC1"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Black",
+    "Hex": "#353535"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Blue",
+    "Hex": "#346FC7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Cream Pink",
+    "Hex": "#F5C6D5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Emerald Blue",
+    "Hex": "#7DDBC8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Green",
+    "Hex": "#63BD51"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Macaron Green",
+    "Hex": "#BDE3B8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Macaron Pink",
+    "Hex": "#F8C6C5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Macaron Purple",
+    "Hex": "#D8CAE3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Macaron Yellow",
+    "Hex": "#FBE08A"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Orange",
+    "Hex": "#F76329"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Red",
+    "Hex": "#D43C47"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite White",
+    "Hex": "#EBEBEB"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite White Blue",
+    "Hex": "#B9E3E7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite White Green",
+    "Hex": "#8EDEA3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Lite Yellow",
+    "Hex": "#F9D53F"
   },
   {
     "Brand": "NOVTAU",
@@ -20354,6 +21523,97 @@
     "Variant": null,
     "Color": "Photochromic UV White to Yellow",
     "Hex": "#E0DDD9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Black",
+    "Hex": "#4E4E4D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blackout Black",
+    "Hex": "#3F3F3F"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blackout Gold",
+    "Hex": "#DAC08D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blackout Gray",
+    "Hex": "#C3C3C4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blackout Pure White",
+    "Hex": "#F4F4F7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blackout Silver",
+    "Hex": "#C5C7C9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Blue",
+    "Hex": "#4DC8F4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Green",
+    "Hex": "#7CE147"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Light Gray",
+    "Hex": "#CCCCCE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Red",
+    "Hex": "#F06C7C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Silver",
+    "Hex": "#CFCFD1"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout White",
+    "Hex": "#F0F0F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Sign Letter Blackout Yellow",
+    "Hex": "#FAF122"
   },
   {
     "Brand": "NOVTAU",
@@ -21589,6 +22849,97 @@
   },
   {
     "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#393939"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Bronze",
+    "Hex": "#968C67"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Brown",
+    "Hex": "#6E4642"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Deep Blue",
+    "Hex": "#3455B3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Gold",
+    "Hex": "#DAA04B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#F0E7D4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Pale Blue",
+    "Hex": "#80DACE"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#B23439"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Skin Tone",
+    "Hex": "#EBC69E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Sky Blue",
+    "Hex": "#34BDE3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Transparent",
+    "Hex": "#F6F5F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "POM",
+    "Variant": null,
+    "Color": "Wood Tone",
+    "Hex": "#C3A582"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Antibacterial Clear",
+    "Hex": "#EDEBE8"
+  },
+  {
+    "Brand": "NOVTAU",
     "Material": "TPU",
     "Variant": null,
     "Color": "Flexible Black",
@@ -21670,6 +23021,391 @@
     "Variant": null,
     "Color": "Flexible Yellow",
     "Hex": "#EFD53A"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Blue",
+    "Hex": "#F5F5F1"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Deep Blue",
+    "Hex": "#22B7F3"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Green",
+    "Hex": "#F6F2E4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Light Green",
+    "Hex": "#98F55F"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Pink",
+    "Hex": "#FAE2D8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Purple",
+    "Hex": "#D87AEC"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Glow Glow Yellow",
+    "Hex": "#EFE9A7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Multi-Color Aurora",
+    "Hex": "#E3F161"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Multi-Color Candy",
+    "Hex": "#F5B05C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Multi-Color Rainbow Blue-Purple 85A",
+    "Hex": "#BFCDF5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Multi-Color Rainbow Blue-Purple 90A",
+    "Hex": "#C2BAF4"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Multi-Color Sea Glass",
+    "Hex": "#40AD7D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Silk Silk Cyan Blue",
+    "Hex": "#44DFE7"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU",
+    "Variant": null,
+    "Color": "Silk Silk Light Silver",
+    "Hex": "#BEBDC1"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#4A4A4B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Cyan Blue",
+    "Hex": "#29E2ED"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Gray",
+    "Hex": "#7C7E80"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Light Blue",
+    "Hex": "#96DCE9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Light Pink",
+    "Hex": "#F8C6D5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Light Yellow",
+    "Hex": "#FAE3B6"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-72D",
+    "Variant": null,
+    "Color": "Natural",
+    "Hex": "#EFEEE9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#2E2E2E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75A",
+    "Variant": null,
+    "Color": "Clear",
+    "Hex": "#E5E6E2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75A",
+    "Variant": null,
+    "Color": "Gray",
+    "Hex": "#959698"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75A",
+    "Variant": null,
+    "Color": "Translucent Yellow",
+    "Hex": "#FAF422"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75A",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#F2F2F0"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75D",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#303030"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-75D",
+    "Variant": null,
+    "Color": "Clear",
+    "Hex": "#EAE7DB"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-80A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#2C2C2C"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-80A",
+    "Variant": null,
+    "Color": "Orange Red",
+    "Hex": "#F67D3E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-80A",
+    "Variant": null,
+    "Color": "Translucent Blue",
+    "Hex": "#0F5BE8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-80A",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#F0EFEC"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#1D1E1D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Blue",
+    "Hex": "#B0BAEA"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Clear",
+    "Hex": "#E4E3DF"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Gray",
+    "Hex": "#999B9D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Orange",
+    "Hex": "#EA4E31"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#F23F46"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Skin Tone",
+    "Hex": "#D0AD7D"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Translucent Blue",
+    "Hex": "#2BA9D2"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Translucent Orange",
+    "Hex": "#E06932"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Translucent Pink",
+    "Hex": "#EE75B8"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Translucent Yellow",
+    "Hex": "#EBF53B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-85A",
+    "Variant": null,
+    "Color": "Yellow",
+    "Hex": "#F4DE41"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#353535"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Clear",
+    "Hex": "#E8E7E5"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Gray",
+    "Hex": "#919395"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Matte Black",
+    "Hex": "#3C3C3B"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Matte Navy Blue",
+    "Hex": "#2C3C66"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Matte Skin Tone",
+    "Hex": "#EDCFB6"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Matte White",
+    "Hex": "#F6F4EF"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Orange Red",
+    "Hex": "#F48848"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Translucent Blue",
+    "Hex": "#2375D9"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "Translucent Red",
+    "Hex": "#DF142E"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-90A",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#F2F1EF"
   },
   {
     "Brand": "NOVTAU",
@@ -21887,6 +23623,13 @@
     "Variant": null,
     "Color": "High-Flow Yellow",
     "Hex": "#EAEA0F"
+  },
+  {
+    "Brand": "NOVTAU",
+    "Material": "TPU-98A",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#2A2A2A"
   },
   {
     "Brand": "NTH Grillon",
@@ -24543,6 +26286,48 @@
   },
   {
     "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Dark Grey",
+    "Hex": "#4D5E70"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Dark Red",
+    "Hex": "#855261"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Desert Sand",
+    "Hex": "#CEB69C"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Light Grey",
+    "Hex": "#ADC4D6"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "ASA-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Navy Blue",
+    "Hex": "#30548E"
+  },
+  {
+    "Brand": "Polymaker",
     "Material": "PA",
     "Variant": null,
     "Color": "PolyMide™ CoPA Black",
@@ -24553,21 +26338,28 @@
     "Material": "PA12-CF10",
     "Variant": null,
     "Color": "Fiberon™ Black",
-    "Hex": "#000000"
+    "Hex": "#302F2F"
   },
   {
     "Brand": "Polymaker",
     "Material": "PA6-CF20",
     "Variant": null,
     "Color": "Fiberon™ Black",
-    "Hex": "#000000"
+    "Hex": "#312F2F"
   },
   {
     "Brand": "Polymaker",
     "Material": "PA6-GF25",
     "Variant": null,
     "Color": "Fiberon™ Grey",
-    "Hex": "#9B9B9B"
+    "Hex": "#75787B"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PA612-CF15",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#302E2F"
   },
   {
     "Brand": "Polymaker",
@@ -24652,6 +26444,55 @@
     "Variant": null,
     "Color": "Natural",
     "Hex": "#E8E6D0"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-CF17",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#302E2F"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ Blue",
+    "Hex": "#6E9EFF"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ Dark Grey",
+    "Hex": "#0F191F"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ Light Grey",
+    "Hex": "#A9ABAF"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ Red",
+    "Hex": "#CC0033"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PET-GF15",
+    "Variant": null,
+    "Color": "Fiberon™ White",
+    "Hex": "#FFFFFF"
   },
   {
     "Brand": "Polymaker",
@@ -24816,6 +26657,13 @@
   },
   {
     "Brand": "Polymaker",
+    "Material": "PETG-CF08",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#302E2F"
+  },
+  {
+    "Brand": "Polymaker",
     "Material": "PLA",
     "Variant": null,
     "Color": "Panchroma™ Celestial Blue",
@@ -24937,8 +26785,134 @@
     "Brand": "Polymaker",
     "Material": "PLA",
     "Variant": null,
+    "Color": "Panchroma™ Dual Silk Aubergine (Lime-Magenta)",
+    "Hex": "#C4CF4C, #AA538E"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Banquet (Gold-Magenta)",
+    "Hex": "#C49449, #AA538E"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Beluga (Silver-Blue)",
+    "Hex": "#BCC2C8, #4999C9"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Caribbean Sea (Blue-Green)",
+    "Hex": "#4999C9, #55B687"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Chameleon (Yellow-Blue)",
+    "Hex": "#EEC810, #4999C9"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Crown (Gold-Silver)",
+    "Hex": "#C49449, #BCC2C8"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Jadeite (Green-Chrome)",
+    "Hex": "#55B687, #85898B"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Sovereign (Gold-Purple)",
+    "Hex": "#C49449, #786BB0"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Dual Silk Sunset (Gold-Red)",
+    "Hex": "#C49449, #CF6076"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
     "Color": "Panchroma™ Dual Sunrise (Red-Yellow)",
     "Hex": "#ED2F2E, #F3C432"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Brown",
+    "Hex": "#C08559"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Green",
+    "Hex": "#008729"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Jade",
+    "Hex": "#AAF2D6"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Light Blue",
+    "Hex": "#46BAE0"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Light Green",
+    "Hex": "#7FEBE2"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Light Pink",
+    "Hex": "#EEBCC8"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Light Purple",
+    "Hex": "#A7A8D9"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Natural",
+    "Hex": "#E1E7E5"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Extra-Translucent Red",
+    "Hex": "#990002"
   },
   {
     "Brand": "Polymaker",
@@ -25569,6 +27543,41 @@
     "Variant": null,
     "Color": "Panchroma™ Regular Yellow",
     "Hex": "#F3B400"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Semi-Translucent Cyan",
+    "Hex": "#08ABFB"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Semi-Translucent Grey",
+    "Hex": "#9199A4"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Semi-Translucent Magenta",
+    "Hex": "#D93B90"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Semi-Translucent Natural",
+    "Hex": "#F7F3E2"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Panchroma™ Semi-Translucent Yellow",
+    "Hex": "#F9ED3D"
   },
   {
     "Brand": "Polymaker",
@@ -26458,6 +28467,90 @@
     "Variant": null,
     "Color": "PolyWood™ Wood",
     "Hex": "#D2A273"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-CF",
+    "Variant": null,
+    "Color": "PolyLite™ Black",
+    "Hex": "#302F31"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Army Green",
+    "Hex": "#61583C"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Black",
+    "Hex": "#18191B"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Blue",
+    "Hex": "#084989"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Grey",
+    "Hex": "#91999F"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Power Tool Green",
+    "Hex": "#CECF45"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Power Tool Red",
+    "Hex": "#CA4140"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Power Tool Teal",
+    "Hex": "#215966"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT Power Tool Yellow",
+    "Hex": "#F6B649"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PLA-GF12",
+    "Variant": null,
+    "Color": "HT White",
+    "Hex": "#EFF0EB"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PPS-CF10",
+    "Variant": null,
+    "Color": "Fiberon™ Black",
+    "Hex": "#302E2F"
+  },
+  {
+    "Brand": "Polymaker",
+    "Material": "PPS-GF20",
+    "Variant": null,
+    "Color": "Fiberon™ Grey",
+    "Hex": "#75787B"
   },
   {
     "Brand": "Polymaker",
@@ -32718,6 +34811,153 @@
     "Hex": "#FFFFFF"
   },
   {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Black",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Blue",
+    "Hex": "#022CAC"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Brown",
+    "Hex": "#522100"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Green",
+    "Hex": "#008000"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Grey",
+    "Hex": "#ADAEB1"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Orange",
+    "Hex": "#FF7214"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Red",
+    "Hex": "#FF0000"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Space Grey",
+    "Hex": "#4F4F4F"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Transparent",
+    "Hex": "#D6D6D622"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "White",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Yellow",
+    "Hex": "#FFFF00"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Apple Green - Refill",
+    "Hex": "#C8FD77"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Beige - Refill",
+    "Hex": "#F6E2C4"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Black - Refill",
+    "Hex": "#000000"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Cocoa Brown - Refill",
+    "Hex": "#322F2F"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Green - Refill",
+    "Hex": "#00FF44"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Grey - Refill",
+    "Hex": "#666666"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Pink - Refill",
+    "Hex": "#FFB0D8"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Red - Refill",
+    "Hex": "#C80000"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "White - Refill",
+    "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Slic3D by Jaycar",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Yellow - Refill",
+    "Hex": "#FFFF00"
+  },
+  {
     "Brand": "Snapmaker",
     "Material": "ABS",
     "Variant": null,
@@ -33185,6 +35425,62 @@
     "Variant": null,
     "Color": "Breakaway Support White",
     "Hex": "#FFFFFF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (Gray Edition) Semi-Translucent Cyan",
+    "Hex": "#08ABFB"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (Gray Edition) Semi-Translucent Gray",
+    "Hex": "#9199A4"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (Gray Edition) Semi-Translucent Magenta",
+    "Hex": "#D93B90"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (Gray Edition) Semi-Translucent Yellow",
+    "Hex": "#F9ED3D"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (White Edition) Semi-Translucent Cyan",
+    "Hex": "#00C3FF"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (White Edition) Semi-Translucent Magenta",
+    "Hex": "#F54399"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (White Edition) Semi-Translucent White",
+    "Hex": "#F5F4F2"
+  },
+  {
+    "Brand": "Snapmaker",
+    "Material": "PLA",
+    "Variant": null,
+    "Color": "Full Spectrum (White Edition) Semi-Translucent Yellow",
+    "Hex": "#FAE727"
   },
   {
     "Brand": "Snapmaker",
@@ -34583,6 +36879,13 @@
     "Brand": "SUNLU",
     "Material": "PETG",
     "Variant": null,
+    "Color": "Beige",
+    "Hex": "#F0E0D6"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "Black",
     "Hex": "#000000"
   },
@@ -34597,8 +36900,36 @@
     "Brand": "SUNLU",
     "Material": "PETG",
     "Variant": null,
+    "Color": "Bone White",
+    "Hex": "#EEE7D4"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Ceramic White",
+    "Hex": "#F4F9FF"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "Chocolate",
     "Hex": "#793D00"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Coffee Brown",
+    "Hex": "#362111"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Cyan",
+    "Hex": "#00A3E0"
   },
   {
     "Brand": "SUNLU",
@@ -34702,8 +37033,36 @@
     "Brand": "SUNLU",
     "Material": "PETG",
     "Variant": null,
+    "Color": "Magenta",
+    "Hex": "#C52E79"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
     "Color": "Midnight",
     "Hex": "#0B1F2D"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Midnight Black",
+    "Hex": "#28334A"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Oak (Wood)",
+    "Hex": "#C2B29A"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Olive Green",
+    "Hex": "#5A6D3D"
   },
   {
     "Brand": "SUNLU",
@@ -34716,7 +37075,14 @@
     "Brand": "SUNLU",
     "Material": "PETG",
     "Variant": null,
-    "Color": "Purple",
+    "Color": "Orange (Sunny Orange)",
+    "Hex": "#ED7334"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Purple (Lavender Purple)",
     "Hex": "#685BC7"
   },
   {
@@ -34732,6 +37098,13 @@
     "Variant": null,
     "Color": "Roasted Chestnut",
     "Hex": "#3C3027"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Roasted Chestnut Black",
+    "Hex": "#1D0E07"
   },
   {
     "Brand": "SUNLU",
@@ -34781,6 +37154,13 @@
     "Variant": null,
     "Color": "Transparent Yellow",
     "Hex": "#E2CC5B"
+  },
+  {
+    "Brand": "SUNLU",
+    "Material": "PETG",
+    "Variant": null,
+    "Color": "Vivid Yellow",
+    "Hex": "#EAC642"
   },
   {
     "Brand": "SUNLU",
